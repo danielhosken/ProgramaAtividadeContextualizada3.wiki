@@ -1,0 +1,1 @@
+Pesquisa em diversas áreas como: semicondutores, metais, polímeros, contagem de células. Capacidade de controle de fundo de campo (reduzindo a informação periférica ao campo focal), aumento de contraste (consequentemente aumento de qualidade de imagem), maior resolução em ambos componentes axiais (lateral e vertical). 

@@ -1,0 +1,1 @@
+Equipamento lê informações ópticas, devolve uma imagem, interação com o usuário (usuário insere informações e recebe informações do dispositivo) e realiza as atividades solicitadas.
